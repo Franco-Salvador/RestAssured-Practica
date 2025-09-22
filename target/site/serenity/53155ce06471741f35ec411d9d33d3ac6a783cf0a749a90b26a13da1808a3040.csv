@@ -1,0 +1,4 @@
+"Story","Title","Result","Date","Stability","Duration (s)"
+"CRUD de Tasks en CrudCrud","Crear una tarea exitosamente","SUCCESS","2025-09-21T21:16:03.2533245-05:00[America/Lima]","0.0","5.29"
+"CRUD de Tasks en CrudCrud","Obtener todas las tareas","SUCCESS","2025-09-21T21:16:08.5473938-05:00[America/Lima]","0.0","1.01"
+"CRUD de Tasks en CrudCrud","Actualizar una tarea existente","SUCCESS","2025-09-21T21:16:09.5618507-05:00[America/Lima]","0.0","3.93"

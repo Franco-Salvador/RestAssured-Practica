@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="0" name="CRUD de Tasks en CrudCrud" skipped="0" tests="5" time="10.23" timestamp="2025-09-21 09:16:03"><testcase name="Crear una tarea exitosamente"/><testcase name="Obtener todas las tareas"/><testcase name="Actualizar una tarea existente"/></testsuite>
